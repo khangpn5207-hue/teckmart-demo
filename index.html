@@ -5,7 +5,7 @@
   <title>TeckMart RMS</title>
 
   <style>
-/* ===== :root{
+:root{
   --bg:#f5f5f5;
   --card:#ffffff;
   --text:#111827;
@@ -365,10 +365,16 @@ textarea{resize:vertical;min-height:90px}
 }
 
 .modal{
-  position:fixed;inset:0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
   background: rgba(0,0,0,.45);
-  display:grid;place-items:center;
-  z-index:60;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
 }
 .modal-card{
   width:min(520px, calc(100vw - 26px));
@@ -379,12 +385,12 @@ textarea{resize:vertical;min-height:90px}
 }
 .modal-title{font-weight:950;margin-bottom:8px}
 .modal-body{color:var(--muted);margin-bottom:12px}
- ===== */
+    
   </style>
 </head>
 <body>
 
-<!-- ===== <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="vi">
 <head>
   <meta charset="UTF-8" />
@@ -1557,11 +1563,9 @@ document.getElementById('systemWmsInspections').textContent = app.returns.length
   </script>
 </body>
 </html>
- ===== -->
-
-
+  
 <script>
-/* ===== /* ===========================
+/* ===========================
    LocalStorage mock database
    OMS: orders
    RMS: returns
@@ -2402,10 +2406,6 @@ $("globalSearch").addEventListener("keydown", (e)=>{
 updateAuthUI();
 if(db.user) showView("orders");
 else showView("login");
-
-
- ===== */
 </script>
-
 </body>
 </html>
